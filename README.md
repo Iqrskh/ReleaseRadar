@@ -155,7 +155,7 @@ If you would like to run ReleaseRadar locally, follow the steps below.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Iqrskh/ReleaseRadar
 cd ReleaseRadar
 ```
 

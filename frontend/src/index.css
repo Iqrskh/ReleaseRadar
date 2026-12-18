@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #20243a;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+
+/* INCIDENT FORM - FINAL LAYOUT FIX */
+
+.incident-form-panel .incident-form {
+  display: block !important;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.incident-form-panel .incident-form-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  width: 100%;
+}
+
+.incident-form-panel .incident-field {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 8px !important;
+  width: 100%;
+  min-width: 0;
+}
+
+.incident-form-panel .incident-field label {
+  display: block !important;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #45465a;
+}
+
+.incident-form-panel .incident-field input,
+.incident-form-panel .incident-field select,
+.incident-form-panel .incident-field textarea {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100%;
+  box-sizing: border-box !important;
+  padding: 12px 14px;
+  border: 1px solid #dedfea;
+  border-radius: 8px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  color: #292b3d;
+}
+
+.incident-form-panel .incident-field input,
+.incident-form-panel .incident-field select {
+  height: 45px;
+}
+
+.incident-form-panel .incident-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.incident-form-panel .incident-description {
+  grid-column: 1 / -1 !important;
+}
+
+.incident-form-panel .incident-form>button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+  min-height: 46px;
+}
+
+@media (max-width: 650px) {
+  .incident-form-panel .incident-form-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .incident-form-panel .incident-description {
+    grid-column: auto !important;
+  }
+}
